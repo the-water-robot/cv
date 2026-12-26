@@ -1,5 +1,6 @@
 ---
 import { getEntry } from "astro:content";
+import Analytics from "../../components/Analytics.astro";
 import { CVPage } from "../../components/CVPage";
 import Header from "../../components/Header.astro";
 import "../../styles/global.css";
@@ -61,6 +62,7 @@ const labels = {
     <link rel="alternate" hreflang="it" href={`${base}`} />
     <link rel="alternate" hreflang="en" href={`${base}en/`} />
     <link rel="canonical" href={`${base}`} />
+    <Analytics />
   </head>
   <body>
     <Header lang="it" name={data.person.name} />

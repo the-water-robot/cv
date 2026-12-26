@@ -9,6 +9,8 @@ export function PrintButton({ pdfUrl, label }: Props) {
       <a
         href={pdfUrl}
         download
+        data-goatcounter-click={`download-${pdfUrl.split("/").pop()}`}
+        data-goatcounter-title={label}
         style={{
           display: "inline-flex",
           alignItems: "center",

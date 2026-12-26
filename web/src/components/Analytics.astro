@@ -1,0 +1,14 @@
+---
+// GoatCounter: cookieless visit counter. Dashboard: https://<code>.goatcounter.com
+const code = "the-water-robot";
+// Set the path explicitly: count.js would otherwise use the canonical URL,
+// which merges /cv/it/ into /cv/.
+const settings = JSON.stringify({ path: Astro.url.pathname });
+---
+
+<script
+  is:inline
+  async
+  src="https://gc.zgo.at/count.js"
+  data-goatcounter={`https://${code}.goatcounter.com/count`}
+  data-goatcounter-settings={settings}></script>
